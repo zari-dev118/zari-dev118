@@ -1,16 +1,39 @@
-## Hi there 👋
+##Hi, I'm Zari 👋
 
-<!--
-**zari-dev118/zari-dev118** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**🎓 Computer Science Student**
 
-Here are some ideas to get you started:
+#I'm a Computer Science student interested in exploring different areas of technology and building practical projects while continuously learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Interests
+
+- Artificial Intelligence & Machine Learning
+- Computer Systems & Architecture
+- Cybersecurity & Data Security
+- Algorithms & Software Development
+
+###Currently Learning
+
+- Python Programming
+- Machine Learning Fundamentals
+- Data Structures & Algorithms
+
+###Featured Project
+
+SMS Spam Detection
+
+A machine learning project that classifies SMS messages as Spam or Ham using TF-IDF and Multinomial Naive Bayes.
+
+- Accuracy: 98.07%
+- Spam F1-score: 92.06%
+
+###Technologies
+
+Python · Pandas · NumPy · Scikit-learn · Matplotlib · Git
+
+###My Goal
+
+To strengthen my computer science foundations, build meaningful projects, and explore research opportunities in technology.
+
+---
+
+***Always learning, always building.***
