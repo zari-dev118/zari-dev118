@@ -1,3 +1,4 @@
+![Zari Pixel World](./zari-pixel-banner.gif)
 ##Hi, I'm Zari 👋
 
 **🎓 Computer Science Student**
