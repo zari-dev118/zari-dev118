@@ -1,4 +1,4 @@
-![Zari Pixel World](./zari-pixel-banner.gif)
+<img src="./zari-pixel-banner.gif" width="100%" alt="Zari Pixel World">
 
 ##Hi, I'm Zari 👋
 
